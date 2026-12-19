@@ -31,4 +31,5 @@ jobs:
           git add -A
           git diff --staged --quiet || { git commit -qm "The ghost went for a walk"; git push -q; }
       - if: github.event_name == 'issues'
-        run: gh issue close "$NUMBER" --comment "Done, go and look at him: https://github.com/Clowdyyy"
+        run: |
+          gh issue close "$NUMBER" --comment "Done! Go and look at him: https://github.com/Clowdyyy"
