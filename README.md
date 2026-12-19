@@ -4,7 +4,7 @@
 </picture>
 
 <!-- YEAR -->
-Every brick is something I did on GitHub in the last year, 198 so far. Today he is wearing an ushanka. Want to change his hat? Pick one:
+Every brick is something I did on GitHub in the last year, 202 so far. [Clowdyyy](https://github.com/Clowdyyy) gave him a crown. Want to change his hat? Pick one:
 <!-- /YEAR -->
 
 <p>
