@@ -1,28 +1,15 @@
-# Hi, I'm Abboskhon 👋
+<p align="center"><a href="https://clowdy.is-a.dev"><img src="img/court.svg" alt="Night, a clay court in Tashkent, the TV tower behind it. Two pixel ghosts are playing tennis" width="100%"></a></p>
 
-Backend Developer and AI Integration Specialist. I help businesses automate workflows, save time, and reduce operational costs by deploying intelligent AI agents, custom chat-bots, and secure local LLM solutions.
+Hi, I'm Abboskhon. I write Telegram bots and small AI tools in Python. My biggest project makes no business sense at all: it's a ghost.
 
-### 🛠️ Tech Stack
+| | |
+|---|---|
+| <img src="img/desk.svg" width="78" alt=""> | **[desk-pet](https://github.com/Clowdyyy/desk-pet)**<br>A pixel ghost that lives on your desktop. Minimizes windows, plays music, does sums, falls asleep when you leave. Windows, macOS, Linux. |
+| <img src="img/food.svg" width="78" alt=""> | **[nutrimind-bot](https://github.com/Clowdyyy/nutrimind-bot)**<br>Send it a photo of your lunch and it counts the calories. |
+| <img src="img/ticket.svg" width="78" alt=""> | **[ai-ticket-agent-fastapi](https://github.com/Clowdyyy/ai-ticket-agent-fastapi)**<br>Reads support tickets and pings a human in Telegram when someone is really angry. |
+| <img src="img/pc.svg" width="78" alt=""> | **[pc-control](https://github.com/Clowdyyy/pc-control)**<br>Left the computer on? Put it to sleep from your phone. |
+| <img src="img/pdf.svg" width="78" alt=""> | **[ai-document-analyst](https://github.com/Clowdyyy/ai-document-analyst)**<br>Ask questions about a PDF. The file never leaves your computer. |
 
-* **Languages:** Python (Core, OOP, Asyncio)
-* **Web Frameworks:** FastAPI, Uvicorn
-* **Databases:** SQLite, SQL
-* **AI & Integrations:** Gemini API (REST v1beta), OpenAI API, Ollama (Local LLMs), Telegram Bot API, Webhooks / Polling
-* **Tools & Environment:** Git, GitHub, Docker, Cursor, PowerShell
+Need a bot, or just want to talk about one? [Telegram](https://t.me/clwdx) · [clowdy.is-a.dev](https://clowdy.is-a.dev)
 
-### 🚀 How I Can Help Your Business
-
-* **AI & LLM Integration:** Connecting AI models (Gemini, ChatGPT, Ollama) to your apps, CRMs, or databases for text analysis, automated customer reviews, and smart response generation.
-* **API & Webhook Development:** Designing fast, asynchronous backend servers using FastAPI for seamless real-time data integration.
-* **Telegram Automation:** Developing advanced bots, interactive AI assistants, and real-time notification/alert systems.
-
-### 💻 Featured Projects
-
-* **[AI Ticket Agent (FastAPI)](https://github.com/clowdyyy/ai-ticket-agent-fastapi)** — An asynchronous AI-powered agent for tech support automation. It processes incoming tickets via Webhooks, analyzes sentiment and intent using the Gemini API, stores logs in SQLite, and forwards urgent alerts straight to Telegram.
-* **[AI Document Analyst](https://github.com/clowdyyy/ai-document-analyst)** — A fully local RAG (Retrieval-Augmented Generation) system for secure PDF document analysis. Users can upload confidential PDFs and interact with them via a custom chat interface powered by a local Llama 3 model via Ollama (100% data privacy, zero external API calls).
-
----
-
-### 📫 Let's Connect!
-* **Telegram:** [@clwdx](https://t.me/clwdx)
-* Feel free to drop me a message here or via freelance platform direct messages!
+<sub>All the ghosts here are drawn by the same code as the one on the desktop.</sub>
