@@ -1,15 +1,34 @@
-<p align="center"><a href="https://clowdy.is-a.dev"><img src="img/court.svg" alt="Night, a clay court in Tashkent, the TV tower behind it. Two pixel ghosts are playing tennis" width="100%"></a></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/name-dark.svg">
+  <img src="img/name-light.svg" width="100%" alt="clowdy, built from green GitHub squares, with a pixel ghost walking over the letters">
+</picture>
 
-Hi, I'm Abboskhon. I write Telegram bots and small AI tools in Python. My biggest project makes no business sense at all: it's a ghost.
+<!-- YEAR -->
+Every brick is something I did on GitHub in the last year, 198 so far. Today he is wearing an ushanka. Want to change his hat? Pick one:
+<!-- /YEAR -->
 
-<table>
-<tr><td><img src="img/desk.gif" width="288" alt="The ghost minimizes the windows, spins and changes hats"></td><td><b><a href="https://github.com/Clowdyyy/desk-pet">desk-pet</a></b><br>A pixel ghost that lives on your desktop. Minimizes windows, plays music, does sums, falls asleep when you leave. Windows, macOS, Linux.</td></tr>
-<tr><td><img src="img/food.gif" width="288" alt="A ghost cook adds up the calories of every dish"></td><td><b><a href="https://github.com/Clowdyyy/nutrimind-bot">nutrimind-bot</a></b><br>Send it a photo of your lunch and it counts the calories.</td></tr>
-<tr><td><img src="img/ticket.gif" width="288" alt="A ghost in headphones sorts letters, a phone rings for the angry ones"></td><td><b><a href="https://github.com/Clowdyyy/ai-ticket-agent-fastapi">ai-ticket-agent-fastapi</a></b><br>Reads support tickets and pings a human in Telegram when someone is really angry.</td></tr>
-<tr><td><img src="img/pc.gif" width="288" alt="A cat ghost puts the computer to sleep from a phone"></td><td><b><a href="https://github.com/Clowdyyy/pc-control">pc-control</a></b><br>Left the computer on? Put it to sleep from your phone.</td></tr>
-<tr><td><img src="img/pdf.gif" width="288" alt="A ghost in glasses finds the right line on a page"></td><td><b><a href="https://github.com/Clowdyyy/ai-document-analyst">ai-document-analyst</a></b><br>Ask questions about a PDF. The file never leaves your computer.</td></tr>
-</table>
+<p>
+<!-- HATS -->
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+crown&body=Press+the+green+button+and+the+ghost+will+put+on+a+crown+in+about+a+minute."><img src="img/hat-crown.svg" width="72" alt="a crown"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+wizard&body=Press+the+green+button+and+the+ghost+will+put+on+a+wizard+hat+in+about+a+minute."><img src="img/hat-wizard.svg" width="72" alt="a wizard hat"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+ushanka&body=Press+the+green+button+and+the+ghost+will+put+on+an+ushanka+in+about+a+minute."><img src="img/hat-ushanka.svg" width="72" alt="an ushanka"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+flower&body=Press+the+green+button+and+the+ghost+will+put+on+a+flower+in+about+a+minute."><img src="img/hat-flower.svg" width="72" alt="a flower"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+antlers&body=Press+the+green+button+and+the+ghost+will+put+on+antlers+in+about+a+minute."><img src="img/hat-antlers.svg" width="72" alt="antlers"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+tophat&body=Press+the+green+button+and+the+ghost+will+put+on+a+top+hat+in+about+a+minute."><img src="img/hat-tophat.svg" width="72" alt="a top hat"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+pumpkin&body=Press+the+green+button+and+the+ghost+will+put+on+a+pumpkin+in+about+a+minute."><img src="img/hat-pumpkin.svg" width="72" alt="a pumpkin"></a>
+<a href="https://github.com/Clowdyyy/Clowdyyy/issues/new?title=ghost%3A+elf&body=Press+the+green+button+and+the+ghost+will+put+on+an+elf+hat+in+about+a+minute."><img src="img/hat-elf.svg" width="72" alt="an elf hat"></a>
+<!-- /HATS -->
+</p>
 
-Need a bot, or just want to talk about one? [Telegram](https://t.me/clwdx) · [clowdy.is-a.dev](https://clowdy.is-a.dev)
+### Hi, I'm Abboskhon
 
-<sub>All the ghosts here are drawn by the same code as the one on the desktop.</sub>
+I write Telegram bots and small AI tools in Python, in Tashkent.
+
+**[desk-pet](https://github.com/Clowdyyy/desk-pet)** is the same ghost, but on your desktop. He minimizes windows, plays music, does sums and falls asleep when you leave. Windows, macOS, Linux.
+
+**[nutrimind-bot](https://github.com/Clowdyyy/nutrimind-bot)** counts calories from a photo of your lunch.<br>
+**[ai-ticket-agent](https://github.com/Clowdyyy/ai-ticket-agent-fastapi)** reads support tickets and calls a human when someone is really angry.<br>
+**[pc-control](https://github.com/Clowdyyy/pc-control)** puts your computer to sleep from your phone.<br>
+**[ai-document-analyst](https://github.com/Clowdyyy/ai-document-analyst)** answers questions about a PDF without sending it anywhere.
+
+Need a bot? Write to me on [Telegram](https://t.me/clwdx), or come see [the house where all of them live](https://clowdy.is-a.dev).
